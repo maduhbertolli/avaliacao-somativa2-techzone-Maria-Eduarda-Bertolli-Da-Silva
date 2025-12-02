@@ -1,0 +1,64 @@
+article {
+display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px
+px;
+}
+
+
+
+
+header {
+    grid-area: header;
+    background: #151bc1;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    grid-area: nav;
+    background: #151bc1;
+    padding: 15px;
+}
+
+main {
+    grid-area: main;
+    padding: 20px;
+    background: #f2f2f2;
+}
+
+aside {
+    grid-area: aside;
+    padding: 20px;
+    background: #ffffff;
+}
+
+footer {
+    grid-area: footer;
+    background: #790fd6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+ 
+li{
+    grid-area: li;
+    background: #151bc1;
+    padding: 15px;
+}
+
+article{
+box-sizing: border-box;
+margin: 4;
+padding: 8;
+}
+
+body {
+font-family: sans-serif;
+padding-top: 6px; /* Espaço para ver os exemplos */
+}
+/* Container para os exemplos */
+
+.container {
+border: 2px dashed #ccc;
+padding: 10px;
+margin-bottom: 20px;
+}
